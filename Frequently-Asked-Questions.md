@@ -1,8 +1,8 @@
 ## Overview
 
-* [How to join over components, without requiring all of them?](#how-to-join-over-components-without-requiring-all-of-them)
+* [How to join over components without requiring all of them?](#how-to-join-over-components-without-requiring-all-of-them)
 
-## How to join over components, without requiring all of them?
+## How to join over components without requiring all of them?
 
 **Answer:** Only join the required ones plus the `Entities` and use `Storage::get` to retrieve the optional ones.
 
