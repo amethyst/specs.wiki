@@ -1,6 +1,6 @@
 # Overview
 
-* [How to join over components, without requiring all of them?](how-to-join-over-components-without-requiring-all-of-them)
+* [[How to join over components, without requiring all of them?|how-to-join-over-components-without-requiring-all-of-them]]
 
 ## How to join over components, without requiring all of them?
 
