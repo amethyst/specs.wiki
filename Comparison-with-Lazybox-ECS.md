@@ -18,7 +18,7 @@ Allowing us to avoid some checks most of the time.
 
 > Also we have the concept of Accessors that statically ensures to the user and the library that the entity is alive and the reference valid.
 
-We don't have that, but I'm not sure about the limitations it brings
+We don't have that, but I'm not sure about the limitations it brings.
 
 > We have Groups that are like Aspects that represents a set of entity that Systems can iterate on instead of calculating it each processing steps although it introduces its own caveat.
 
@@ -32,7 +32,9 @@ Highly flexible on our side:
 * aspects
 * barriers
 * or manual `RunNow` / user-built scheduler
+* now also `par!` / `seq!` stuff
 
 > At last, we had a lot of trouble to handle serialization and our new ecs is (in theory) designed to ease that.
 
-Serialization could be easier.
+~~Serialization could be easier.~~
+Update: Our new serialization is much easier and highly flexible.
