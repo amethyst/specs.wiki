@@ -3,6 +3,8 @@ Welcome to the Specs wiki!
 This wiki only contains a few pages, which can be both accessed with the following links
 and the "Pages" overview on the right.
 
+Note: some pages might be outdated and / or incomplete.
+
 ## Frequently Asked Questions
 
 There are some questions that come up from time to time,
